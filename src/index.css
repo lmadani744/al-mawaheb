@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{--bg:#f7faf6;--ink:#10261a;--card:#ffffff;--mute:#4a5f52;--line:#d9e5dc;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#0a1a11;--ink:#eaf3ec;--card:#10271a;--mute:#a9c0b0;--line:#1f3d2b;color-scheme:dark}}
+html{font-size:112.5%;scroll-padding-top:5rem;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;line-height:1.9;font-size:1.0625rem;padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2,h3{font-family:'Reem Kufi','Tajawal',sans-serif}
+.pitch{background-color:#06361e;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 80px,transparent 80px 160px)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rise{animation:rise .8s ease both}
+@media (prefers-reduced-motion:reduce){.rise{animation:none}html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible{outline:3px solid #fbb130;outline-offset:3px}
