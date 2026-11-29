@@ -414,6 +414,42 @@ function TeamsPage({ catKey, teamId }) {
           </div>
         </PageBand>
         <section className="max-w-5xl mx-auto px-5 py-10 md:py-16">
+          {/* معلومات المدرب */}
+          {team.coach && (
+            <div className="rounded-2xl bg-card border border-line p-5 mb-10">
+              <h2 className="text-2xl font-bold text-green mb-5">
+                الطاقم التقني
+              </h2>
+
+              <div className="flex items-center gap-4">
+                {team.coach.photo ? (
+                  <img
+                    src={team.coach.photo}
+                    alt={team.coach.name}
+                    className="w-20 h-20 rounded-full object-cover border-2 border-gold"
+                  />
+                ) : (
+                  <div className="w-20 h-20 rounded-full bg-green/10 text-green grid place-items-center">
+                    <Silhouette className="w-10 h-10" />
+                  </div>
+                )}
+
+                <div>
+                  <p className="text-sm text-mute">مدرب الفريق</p>
+
+                  <h3 className="text-xl font-bold text-green">
+                    {team.coach.name}
+                  </h3>
+
+                  {team.coach.phone && (
+                    <p className="text-mute mt-1" dir="ltr">
+                      {team.coach.phone}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </div>
+          )}
           <h2 className="text-[clamp(1.6rem,6vw,2.4rem)] font-bold text-green">لاعبو الفريق</h2>
           <div className="h-1.5 w-20 rounded-full bg-gold mt-3 mb-8" />
           {team.players.length === 0 ? (
@@ -426,7 +462,17 @@ function TeamsPage({ catKey, teamId }) {
                     <PlayerPhoto src={p.photo} alt={p.name} className="w-full aspect-[3/4]" />
                     {p.number != null && <span className="absolute top-2 start-2 w-9 h-9 rounded-full bg-gold text-deep font-kufi font-bold text-lg grid place-items-center shadow">{p.number}</span>}
                   </div>
-                  <p className="px-3 py-3 text-center font-bold leading-snug">{p.name}</p>
+                  
+<div className="px-3 py-3 text-center">
+  <p className="font-bold leading-snug">{p.name}</p>
+
+  {p.year && (
+    <p className="text-sm text-mute mt-1">
+      سنة الميلاد: {p.year}
+    </p>
+  )}
+</div>
+
                 </li>
               ))}
             </ul>
