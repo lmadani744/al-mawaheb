@@ -1,14 +1,38 @@
 # بطولة المواهب لكرة القدم – النسخة الثانية
 
-موقع ثابت (React + Vite + Tailwind CSS).
+موقع ثابت (React + Vite + Tailwind CSS) بلا قاعدة بيانات ولا لوحة إدارة.
 
 ## التشغيل محليًا
     npm install
-    npm run dev
+    npm run dev        # ثم افتح العنوان الذي يظهر (غالبًا http://localhost:5173)
 
 ## البناء
     npm run build      # الناتج في مجلد dist
+    npm run preview    # معاينة النسخة النهائية
 
 ## النشر على Vercel
-1. ارفع المجلد إلى GitHub ثم استورده من vercel.com/new، أو شغّل `npx vercel` داخل المجلد.
-2. Vercel يتعرف على Vite تلقائيًا: Build Command = `npm run build`، Output Directory = `dist`.
+ارفع المجلد إلى GitHub ثم استورده من vercel.com/new، أو شغّل `npx vercel`.
+Vercel يتعرف على Vite تلقائيًا (Build: `npm run build`، Output: `dist`).
+
+## إضافة الفرق المشاركة واللاعبين
+كل بيانات الفرق في ملف واحد: `src/data/teams.js`. كل فئة تستوعب 8 فرق كحد أقصى، والأماكن الفارغة تظهر تلقائيًا «مكان شاغر».
+
+1. **الصور:** ضعها في `public/teams/cat1/<اسم-الفريق>/` (الفئة الأولى) أو `public/teams/cat2/<اسم-الفريق>/` (الفئة الثانية).
+   - يفضَّل أن يكون اسم المجلد والملفات بحروف لاتينية صغيرة بلا فراغات، مثل `ahlan/youssef.jpg`.
+   - صور اللاعبين الأفضل أن تكون عمودية (3:4) وبحجم أقل من 300 كيلوبايت.
+2. **الفريق:** افتح `src/data/teams.js` وانسخ المثال الموجود في أعلى الملف داخل `teams: [ ... ]` للفئة المناسبة، ثم عدّل البيانات:
+
+```js
+{
+  id: 'ahlan',                        // معرّف فريد بحروف لاتينية بلا فراغات
+  name: 'نادي الأمل',                  // اسم الفريق
+  logo: '/teams/cat1/ahlan/logo.jpg',  // شعار الفريق (اختياري)
+  players: [
+    { name: 'يوسف الأمراني', number: 10, photo: '/teams/cat1/ahlan/youssef.jpg' },
+    { name: 'أيمن بنعلي',    number: 7,  photo: '/teams/cat1/ahlan/aymen.jpg' },
+  ],
+},
+```
+3. أضف فريقًا بعد آخر مفصولة بفاصلة، ثم أعد النشر (إن كان المشروع على GitHub يكفي رفع التعديل).
+
+الحقول `logo` و`photo` و`number` اختيارية؛ عند غيابها تظهر صورة بديلة.
