@@ -553,12 +553,59 @@ export const CATEGORIES_DATA = [
           },
         ],
       },
-      // {
-      //   id: 'cat2-team5',
-      //   name: 'الفريق الخامس',
-      //   logo: '/teams/default-team.png',
-      //   players: [],
-      // },
+      {
+        id: 'ajaxhakama',
+        name: 'أجاكس حكامة',
+        logo: '/teams/cat2/ajaxhakama/ajaxhakama.jpeg',
+        coach: {
+        name: 'يحيى أمطوط ',
+        photo: '/teams/default-player.png',
+              },
+        players: [
+          {
+            name: 'يحيى أمطوط ',
+            number: 1,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'سليمان ألبشا',
+            number: 2,
+            photo: '/teams/default-player.png',
+            year: '2008',
+          },
+          {
+            name: 'سليمان دويب نجار',
+            number: 3,
+            photo: '/teams/default-player.png',
+            year: '2008',
+          },
+          {
+            name: 'منصف أيت أحمد',
+            number: 4,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'بلال الخياط',
+            number: 5,
+            photo: '/teams/default-player.png',
+            year: '2009',
+          },
+          {
+            name: 'محمد أمين زيدي',
+            number: 6,
+            photo: '/teams/default-player.png',
+            year: '2009',
+          },
+          {
+            name: 'عبدالله البقالي',
+            number: 7,
+            photo: '/teams/default-player.png',
+            year: '2008',
+          },
+        ],
+      },
       // {
       //   id: 'cat2-team6',
       //   name: 'الفريق السادس',
