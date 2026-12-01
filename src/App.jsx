@@ -410,7 +410,7 @@ function TeamsPage({ catKey, teamId }) {
         <PageBand crumbs={[['#top', 'الرئيسية'], ['#/teams', 'الفرق المشاركة'], [`#/teams/${cat.key}`, cat.title], [null, team.name]]} title={team.name}>
           <div className="mt-4 flex items-center gap-4">
             <TeamBadge team={team} size="w-20 h-20 text-4xl" />
-            <p className="text-white/85 text-lg">{cat.title} · {LTR(cat.age)} سنة<br />{team.players.length}لاعبين</p>
+            <p className="text-white/85 text-lg">{cat.title} · {LTR(cat.age)} سنة<br />{team.players.length} لاعبين </p>
           </div>
         </PageBand>
         <section className="max-w-5xl mx-auto px-5 py-10 md:py-16">
