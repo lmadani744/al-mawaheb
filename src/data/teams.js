@@ -246,16 +246,65 @@ export const CATEGORIES_DATA = [
           // },
         ],
       },
-      // {
-      //   id: 'cat1-team5',
-      //   name: 'الفريق الخامس',
-      //   logo: '/teams/default-team.png',
-      // coach: {
-      //   name: 'ريان الزواق',
-      //   photo: '/teams/default-player.png',
-      //         },
-      //   players: [],
-      // },
+      {
+        id: 'chababnhal',
+        name: 'شباب النحل',
+        logo: '/teams/default-team.png',
+      coach: {
+        name: 'البشير المعتصم',
+        photo: '/teams/default-player.png',
+              },
+        players: [
+          {
+            name: 'إلياس المعتصم',
+            number: 1,
+            photo: '/teams/default-player.png',
+            year: '2012',
+          },
+          {
+            name: 'إسماعيل بضراوي',
+            number: 2,
+            photo: '/teams/default-player.png',
+            year: '2011',
+          },
+          {
+            name: 'محمد كليطة',
+            number: 3,
+            photo: '/teams/default-player.png',
+            year: '2012',
+          },
+          {
+            name: 'مهدي الشركي',
+            number: 4,
+            photo: '/teams/default-player.png',
+            year: '2011',
+          },
+          {
+            name: 'محمد حدوا',
+            number: 5,
+            photo: '/teams/default-player.png',
+            year: '2011',
+          },
+          {
+            name: 'إسماعيل العوفي',
+            number: 6,
+            photo: '/teams/default-player.png',
+            year: '2012',
+          },
+          {
+            name: 'سليمان العوفي',
+            number: 7,
+            photo: '/teams/default-player.png',
+            year: '2013',
+          },
+          // {
+          //   name: 'محمد سعيد الأشهوب',
+          //   number: 8,
+          //   photo: '/teams/default-player.png',
+          //   year: '2010',
+          // },
+        ],
+      },
       // {
       //   id: 'cat1-team6',
       //   name: 'الفريق السادس',
