@@ -79,7 +79,7 @@ export const CATEGORIES_DATA = [
         id: 'chababcherarba',
         name: 'شباب الشراربة',
         logo: '/teams/default-team.png',
-      coach: {
+        coach: {
         name: 'هشام الشريب',
         photo: '/teams/default-player.png',
               },
@@ -128,26 +128,124 @@ export const CATEGORIES_DATA = [
           },
         ],
       },
-      // {
-      //   id: 'cat1-team3',
-      //   name: 'الفريق الثالث',
-      //   logo: '/teams/default-team.png',
-      // coach: {
-      //   name: 'ريان الزواق',
-      //   photo: '/teams/default-player.png',
-      //         },
-      //   players: [],
-      // },
-      // {
-      //   id: 'cat1-team4',
-      //   name: 'الفريق الرابع',
-      //   logo: '/teams/default-team.png',
-      // coach: {
-      //   name: 'ريان الزواق',
-      //   photo: '/teams/default-player.png',
-      //         },
-      //   players: [],
-      // },
+      {
+        id: 'chababkalaya',
+        name: 'شباب قلعية',
+        logo: '/teams/default-team.png',
+        coach: {
+        name: 'منتصر الغرباوي',
+        photo: '/teams/default-player.png',
+              },
+        players: [
+          {
+            name: 'محمد الطويل',
+            number: 1,
+            photo: '/teams/default-player.png',
+            year: '2012',
+          },
+          {
+            name: 'محمد رابح',
+            number: 2,
+            photo: '/teams/default-player.png',
+            year: '2012',
+          },
+          {
+            name: 'عادل رابح',
+            number: 3,
+            photo: '/teams/default-player.png',
+            year: '2013',
+          },
+          {
+            name: 'ابراهيم المقدم',
+            number: 4,
+            photo: '/teams/default-player.png',
+            year: '2010',
+          },
+          {
+            name: 'الياس المقدم',
+            number: 5,
+            photo: '/teams/default-player.png',
+            year: '2013',
+          },
+          {
+            name: 'سليمان بليط',
+            number: 6,
+            photo: '/teams/default-player.png',
+            year: '2012',
+          },
+          {
+            name: 'أكرم الدراز',
+            number: 7,
+            photo: '/teams/default-player.png',
+            year: '2010',
+          },
+          {
+            name: 'محمد سعيد الأشهوب',
+            number: 8,
+            photo: '/teams/default-player.png',
+            year: '2010',
+          },
+        ],
+      },
+      {
+        id: 'chababkhereb',
+        name: 'شباب الخرب',
+        logo: '/teams/default-team.png',
+      coach: {
+        name: 'عبد الصمد الحجوجي',
+        photo: '/teams/default-player.png',
+              },
+        players: [
+          {
+            name: 'مراد العمارتي',
+            number: 1,
+            photo: '/teams/default-player.png',
+            year: '2010',
+          },
+          {
+            name: 'علي عمران',
+            number: 2,
+            photo: '/teams/default-player.png',
+            year: '2012',
+          },
+          {
+            name: 'سعد العسري',
+            number: 3,
+            photo: '/teams/default-player.png',
+            year: '2011',
+          },
+          {
+            name: 'محمد بن مسعود',
+            number: 4,
+            photo: '/teams/default-player.png',
+            year: '2011',
+          },
+          {
+            name: 'سي محمد العوفي',
+            number: 5,
+            photo: '/teams/default-player.png',
+            year: '2013',
+          },
+          // {
+          //   name: 'سليمان بليط',
+          //   number: 6,
+          //   photo: '/teams/default-player.png',
+          //   year: '2012',
+          // },
+          // {
+          //   name: 'أكرم الدراز',
+          //   number: 7,
+          //   photo: '/teams/default-player.png',
+          //   year: '2010',
+          // },
+          // {
+          //   name: 'محمد سعيد الأشهوب',
+          //   number: 8,
+          //   photo: '/teams/default-player.png',
+          //   year: '2010',
+          // },
+        ],
+      },
       // {
       //   id: 'cat1-team5',
       //   name: 'الفريق الخامس',
@@ -203,7 +301,7 @@ export const CATEGORIES_DATA = [
       {
         id: 'brotherhood',
         name: 'BrotherHood FC',
-        logo: '/teams/default-team.png',
+        logo: '/teams/cat2/brotherhood/brotherhood.jpeg',
         coach: {
         name: 'الغرباوي',
         photo: '/teams/default-player.png',
@@ -300,18 +398,112 @@ export const CATEGORIES_DATA = [
           },
         ],
       },
-      // {
-      //   id: 'cat2-team3',
-      //   name: 'الفريق الثالث',
-      //   logo: '/teams/default-team.png',
-      //   players: [],
-      // },
-      // {
-      //   id: 'cat2-team4',
-      //   name: 'الفريق الرابع',
-      //   logo: '/teams/default-team.png',
-      //   players: [],
-      // },
+      {
+        id: 'nojom',
+        name: 'فريق النجوم',
+        logo: '/teams/cat2/nojom/nojom.jpeg',
+        coach: {
+        name: 'سهيل الخضراوي',
+        photo: '/teams/default-player.png',
+              },
+        players: [
+          {
+            name: 'رضوان عروس',
+            number: 1,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'عبد الله الديب',
+            number: 2,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'يحيى أحجيج',
+            number: 3,
+            photo: '/teams/default-player.png',
+            year: '2009',
+          },
+          {
+            name: 'موسى ركدو',
+            number: 4,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'رضا لحلو',
+            number: 5,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'عبد الله الهروس',
+            number: 6,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          // {
+          //   name: 'عدنان الزوجال',
+          //   number: 7,
+          //   photo: '/teams/default-player.png',
+          //   year: '2008',
+          // },
+        ],
+      },
+      {
+        id: 'noujoumkalaya',
+        name: 'نجوم قلعية',
+        logo: '/teams/cat2/noujoumkalaya/noujoumkalaya.jpeg',
+        coach: {
+        name: 'عماد الطويل',
+        photo: '/teams/default-player.png',
+              },
+        players: [
+          {
+            name: 'الأمين الأشهوب',
+            number: 1,
+            photo: '/teams/default-player.png',
+            year: '2009',
+          },
+          {
+            name: 'محمد المقدم',
+            number: 2,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'عبد السلام بنكاوي',
+            number: 3,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'بلال بنكاوي',
+            number: 4,
+            photo: '/teams/default-player.png',
+            year: '2008',
+          },
+          {
+            name: 'حمزة أصوفي',
+            number: 5,
+            photo: '/teams/default-player.png',
+            year: '2009',
+          },
+          {
+            name: 'عبد القادر بنكاوي',
+            number: 6,
+            photo: '/teams/default-player.png',
+            year: '2007',
+          },
+          {
+            name: 'بدر الدين المزنود',
+            number: 7,
+            photo: '/teams/default-player.png',
+            year: '2008',
+          },
+        ],
+      },
       // {
       //   id: 'cat2-team5',
       //   name: 'الفريق الخامس',
